@@ -1,0 +1,7 @@
+config.json
+.idea/
+*.iml
+.dart_tool/
+.flutter-plugins*
+build/
+.DS_Store
