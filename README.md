@@ -23,7 +23,7 @@
 
 ## 5. APK
 
-Публикация отложена по решению автора. Перед сдачей поместите app-release.apk в GitHub Release с тегом на сдаваемом коммите и вставьте сюда прямую ссылку на файл.
+Release можно найти по данной ссылке: https://github.com/Griboedov99/Cat_dating_app/releases/tag/APK
 
 ## 6. Запуск и проверки
 
